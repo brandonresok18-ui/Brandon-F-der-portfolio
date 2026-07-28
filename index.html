@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="nl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brandon Resok Fader | Portfolio</title>
+  <meta name="description" content="Persoonlijk portfolio van Brandon Resok Fader – Verkoopadviseur outdoor & wandelschoenen met affiniteit voor IT en webdevelopment." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              300: '#7dd3fc',
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+              800: '#075985',
+              900: '#0c4a6e',
+              950: '#082f49',
+            },
+            accent: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              200: '#a7f3d0',
+              300: '#6ee7b7',
+              400: '#34d399',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#064e3b',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .gradient-bg {
+      background: linear-gradient(135deg, #0c4a6e 0%, #064e3b 100%);
+    }
+    .card-hover {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- Navigatie -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#home" class="text-xl font-bold text-primary-900 tracking-tight">
+          Brandon<span class="text-accent-600">.</span>
+        </a>
+        <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+          <a href="#over-mij" class="text-slate-600 hover:text-primary-700 transition">Over mij</a>
+          <a href="#ervaring" class="text-slate-600 hover:text-primary-700 transition">Ervaring</a>
+          <a href="#vaardigheden" class="text-slate-600 hover:text-primary-700 transition">Vaardigheden</a>
+          <a href="#interesses" class="text-slate-600 hover:text-primary-700 transition">Interesses</a>
+          <a href="#contact" class="bg-primary-800 text-white px-4 py-2 rounded-lg hover:bg-primary-900 transition">Contact</a>
+        </div>
+        <!-- Mobile menu button -->
+        <button id="menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200">
+      <div class="px-4 py-3 space-y-2">
+        <a href="#over-mij" class="block py-2 text-slate-600 hover:text-primary-700">Over mij</a>
+        <a href="#ervaring" class="block py-2 text-slate-600 hover:text-primary-700">Ervaring</a>
+        <a href="#vaardigheden" class="block py-2 text-slate-600 hover:text-primary-700">Vaardigheden</a>
+        <a href="#interesses" class="block py-2 text-slate-600 hover:text-primary-700">Interesses</a>
+        <a href="#contact" class="block py-2 font-medium text-primary-800">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="pt-28 pb-20 sm:pt-32 sm:pb-28 gradient-bg text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <p class="text-accent-300 font-medium mb-3 tracking-wide uppercase text-sm">Verkoopadviseur · Outdoor & Tech</p>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
+          Brandon Resok Fader
+        </h1>
+        <p class="text-lg sm:text-xl text-slate-200 mb-8 leading-relaxed max-w-2xl">
+          Klantgerichte professional met een sterke retailachtergrond, affiniteit voor IT & webdevelopment en een scherp oog voor kwaliteit en advies.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#ervaring" class="inline-flex items-center gap-2 bg-white text-primary-900 font-semibold px-6 py-3 rounded-xl hover:bg-slate-100 transition shadow-lg">
+            Bekijk ervaring
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </a>
+          <a href="#contact" class="inline-flex items-center gap-2 border-2 border-white/40 text-white font-semibold px-6 py-3 rounded-xl hover:bg-white/10 transition">
+            Neem contact op
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Over mij -->
+  <section id="over-mij" class="py-20 sm:py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-bold text-primary-900 mb-6">Over mij</h2>
+          <div class="space-y-4 text-slate-600 leading-relaxed">
+            <p>
+              Ik ben Brandon, een leergierige en klantgerichte professional die zich thuis voelt in de wereld van retail en outdoor. Momenteel werk ik als verkoopadviseur wandelschoenen & outdoor[...]
+            </p>
+            <p>
+              Naast mijn passie voor outdoor en persoonlijk advies heb ik een sterke interesse in techniek en IT. Ik experimenteer met front-end webdevelopment (HTML, CSS, JavaScript) en heb erva[...]
+            </p>
+            <p>
+              Ik blijf me constant ontwikkelen – of het nu gaat om productkennis, digitale vaardigheden of persoonlijke groei. Mijn ambities liggen onder meer bij Retail Management / Retail Spe[...]
+            </p>
+          </div>
+        </div>
+        <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100">
+          <h3 class="text-lg font-semibold text-primary-900 mb-6">In één oogopslag</h3>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <span class="flex-shrink-0 w-8 h-8 rounded-lg bg-accent-100 text-accent-700 flex items-center justify-center">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.99[...]
+              </span>
+              <div>
+                <p class="font-medium text-slate-800">Locatie</p>
+                <p class="text-sm text-slate-500">Middelburg, Zeeland</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="flex-shrink-0 w-8 h-8 rounded-lg bg-primary-100 text-primary-700 flex items-center justify-center">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112[...]
+              </span>
+              <div>
+                <p class="font-medium text-slate-800">Huidige functie</p>
+                <p class="text-sm text-slate-500">Verkoopadviseur Outdoor – BD Store</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="flex-shrink-0 w-8 h-8 rounded-lg bg-accent-100 text-accent-700 flex items-center justify-center">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></[...]
+              </span>
+              <div>
+                <p class="font-medium text-slate-800">Focus</p>
+                <p class="text-sm text-slate-500">Retail · Outdoor · IT & Web</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ervaring & Opleiding -->
+  <section id="ervaring" class="py-20 sm:py-24 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl sm:text-4xl font-bold text-primary-900 mb-3">Ervaring & Opleiding</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">Mijn loopbaan in retail en mijn ambities op het gebied van management en bedrijfskunde.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-10">
+        <!-- Werkervaring -->
+        <div>
+          <h3 class="text-xl font-semibold text-primary-900 mb-6 flex items-center gap-2">
+            <span class="w-8 h-8 rounded-lg bg-primary-100 text-primary-700 flex items-center justify-center text-sm">💼</span>
+            Werkervaring
+          </h3>
+          <div class="space-y-6 relative before:absolute before:left-4 before:top-2 before:bottom-2 before:w-0.5 before:bg-slate-200">
+            <!-- Job 1 -->
+            <div class="relative pl-12">
+              <div class="absolute left-0 top-1 w-8 h-8 rounded-full bg-accent-500 border-4 border-white shadow flex items-center justify-center">
+                <div class="w-2 h-2 rounded-full bg-white"></div>
+              </div>
+              <div class="bg-white rounded-xl p-5 border border-slate-100 card-hover">
+                <p class="text-sm font-medium text-accent-600 mb-1">Huidig</p>
+                <h4 class="font-semibold text-slate-900">Verkoopadviseur Wandelschoenen & Outdoor</h4>
+                <p class="text-sm text-slate-500 mb-2">BD Store · Middelburg</p>
+                <p class="text-sm text-slate-600">Gespecialiseerd advies over outdoor- en wandelschoenen. Klantgericht verkopen met focus op productkennis, pasvorm en gebruikssituatie.</p>
+              </div>
+            </div>
+            <!-- Job 2 -->
+            <div class="relative pl-12">
+              <div class="absolute left-0 top-1 w-8 h-8 rounded-full bg-primary-600 border-4 border-white shadow flex items-center justify-center">
+                <div class="w-2 h-2 rounded-full bg-white"></div>
+              </div>
+              <div class="bg-white rounded-xl p-5 border border-slate-100 card-hover">
+                <h4 class="font-semibold text-slate-900">Retail Sales</h4>
+                <p class="text-sm text-slate-500 mb-2">ANWB · MediaMarkt · Leen Bakker</p>
+                <p class="text-sm text-slate-600">Brede retailervaring in verschillende branches: outdoor/recreatie, consumentenelektronica en wooninrichting. Sterke focus op klantbeleving en adv[...]
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Opleiding -->
+        <div>
+          <h3 class="text-xl font-semibold text-primary-900 mb-6 flex items-center gap-2">
+            <span class="w-8 h-8 rounded-lg bg-accent-100 text-accent-700 flex items-center justify-center text-sm">🎓</span>
+            Opleiding & Ambities
+          </h3>
+          <div class="space-y-6">
+            <div class="bg-white rounded-xl p-5 border border-slate-100 card-hover">
+              <p class="text-sm font-medium text-accent-600 mb-1">Afgerond</p>
+              <h4 class="font-semibold text-slate-900">Cursus Office Management</h4>
+              <p class="text-sm text-slate-500">NHA</p>
+            </div>
+            <div class="bg-white rounded-xl p-5 border border-slate-100 card-hover">
+              <p class="text-sm font-medium text-primary-600 mb-1">Ambitie</p>
+              <h4 class="font-semibold text-slate-900">Retail Specialist / Retail Management</h4>
+              <p class="text-sm text-slate-500">BBL-traject</p>
+            </div>
+            <div class="bg-white rounded-xl p-5 border border-slate-100 card-hover">
+              <p class="text-sm font-medium text-primary-600 mb-1">Interesse</p>
+              <h4 class="font-semibold text-slate-900">Bedrijfskunde</h4>
+              <p class="text-sm text-slate-500">Verdere ontwikkeling in management & organisatie</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vaardigheden -->
+  <section id="vaardigheden" class="py-20 sm:py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl sm:text-4xl font-bold text-primary-900 mb-3">Vaardigheden</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">De brug tussen retailexpertise en technische interesse.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Retail & Soft Skills -->
+        <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100">
+          <h3 class="text-lg font-semibold text-primary-900 mb-6 flex items-center gap-2">
+            <svg class="w-5 h-5 text-accent-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 0[...]
+            Retail & Soft Skills
+          </h3>
+          <div class="space-y-5">
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="font-medium text-slate-700">Klantgericht adviseren & verkopen</span>
+                <span class="text-slate-500">Expert</span>
+              </div>
+              <div class="h-2 bg-slate-200 rounded-full overflow-hidden">
+                <div class="h-full bg-accent-500 rounded-full" style="width: 95%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="font-medium text-slate-700">Productkennis (outdoor, hardware, elektronica)</span>
+                <span class="text-slate-500">Gevorderd</span>
+              </div>
+              <div class="h-2 bg-slate-200 rounded-full overflow-hidden">
+                <div class="h-full bg-accent-500 rounded-full" style="width: 90%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="font-medium text-slate-700">Organiseren & Office Management</span>
+                <span class="text-slate-500">Gevorderd</span>
+              </div>
+              <div class="h-2 bg-slate-200 rounded-full overflow-hidden">
+                <div class="h-full bg-accent-500 rounded-full" style="width: 85%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="font-medium text-slate-700">Communicatie & advies</span>
+                <span class="text-slate-500">Expert</span>
+              </div>
+              <div class="h-2 bg-slate-200 rounded-full overflow-hidden">
+                <div class="h-full bg-accent-500 rounded-full" style="width: 92%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical & IT -->
+        <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100">
+          <h3 class="text-lg font-semibold text-primary-900 mb-6 flex items-center gap-2">
+            <svg class="w-5 h-5 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 [...]
+            Technical & IT Skills
+          </h3>
+          <div class="space-y-5">
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="font-medium text-slate-700">HTML & CSS</span>
+                <span class="text-slate-500">Gevorderd</span>
+              </div>
+              <div class="h-2 bg-slate-200 rounded-full overflow-hidden">
+                <div class="h-full bg-primary-600 rounded-full" style="width: 80%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="font-medium text-slate-700">JavaScript</span>
+                <span class="text-slate-500">Basis / Intermediate</span>
+              </div>
+              <div class="h-2 bg-slate-200 rounded-full overflow-hidden">
+                <div class="h-full bg-primary-600 rounded-full" style="width: 60%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="font-medium text-slate-700">Hardware onderhoud & reparatie</span>
+                <span class="text-slate-500">Gevorderd</span>
+              </div>
+              <div class="h-2 bg-slate-200 rounded-full overflow-hidden">
+                <div class="h-full bg-primary-600 rounded-full" style="width: 85%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="font-medium text-slate-700">Smartphone / schermreparatie</span>
+                <span class="text-slate-500">Praktijkervaring</span>
+              </div>
+              <div class="h-2 bg-slate-200 rounded-full overflow-hidden">
+                <div class="h-full bg-primary-600 rounded-full" style="width: 75%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interesses / Hobbies -->
+  <section id="interesses" class="py-20 sm:py-24 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl sm:text-4xl font-bold text-primary-900 mb-3">Interesses & Hobbies</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">Wat me energie geeft buiten het werk.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 text-center card-hover">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-accent-100 text-accent-700 flex items-center justify-center">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></sv[...]
+          </div>
+          <h3 class="font-semibold text-slate-900 mb-2">Hardlopen</h3>
+          <p class="text-sm text-slate-600">Actief bezig met opbouwen naar langere afstanden. Discipline, focus en buiten zijn.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 text-center card-hover">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-primary-100 text-primary-700 flex items-center justify-center">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 0[...]
+          </div>
+          <h3 class="font-semibold text-slate-900 mb-2">Outdoor & Hiken</h3>
+          <p class="text-sm text-slate-600">Wandelen in de natuur en het testen/beoordelen van gear en schoenen. Praktijkervaring die ik meeneem in mijn advies.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 text-center card-hover">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-slate-200 text-slate-700 flex items-center justify-center">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3[...]
+          </div>
+          <h3 class="font-semibold text-slate-900 mb-2">Techniek & IT</h3>
+          <p class="text-sm text-slate-600">Klussen, hardware-onderhoud en experimenteren met webdevelopment. Altijd bezig met hoe dingen werken.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 sm:py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl sm:text-4xl font-bold text-primary-900 mb-3">Contact</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto">Heb je een vraag, een interessante kans of wil je gewoon kennismaken? Stuur me een bericht.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-5 gap-10">
+        <!-- Contact info -->
+        <div class="lg:col-span-2 space-y-6">
+          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100">
+            <h3 class="font-semibold text-primary-900 mb-4">Laten we praten</h3>
+            <ul class="space-y-4 text-sm">
+              <li class="flex items-center gap-3">
+                <span class="w-10 h-10 rounded-xl bg-primary-100 text-primary-700 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22[...]
+                </span>
+                <div>
+                  <p class="text-slate-500">E-mail</p>
+                  <a href="mailto:brandon@voorbeeld.nl" class="font-medium text-primary-800 hover:underline">brandon@voorbeeld.nl</a>
+                </div>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-10 h-10 rounded-xl bg-accent-100 text-accent-700 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a[...]
+                </span>
+                <div>
+                  <p class="text-slate-500">Locatie</p>
+                  <p class="font-medium text-slate-800">Middelburg, Zeeland</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100">
+            <h3 class="font-semibold text-primary-900 mb-4">Sociale media</h3>
+            <div class="flex gap-3">
+              <a href="#" class="w-11 h-11 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-primary-50 hover:text-primary-700 hover:border-prim[...]
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.4[...]
+              </a>
+              <a href="#" class="w-11 h-11 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-primary-50 hover:text-primary-700 hover-border-prim[...]
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.[...]
+              </a>
+            </div>
+            <p class="text-xs text-slate-400 mt-3">Vervang de links door je eigen profielen.</p>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="lg:col-span-3">
+          <form class="bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-100 space-y-5" onsubmit="event.preventDefault(); alert('Bedankt voor je bericht! (Dit is een demo-formulier – koppe[...]
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="name" class="block text-sm font-medium text-slate-700 mb-1.5">Naam</label>
+                <input type="text" id="name" name="name" required class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-primary-500 focu[...]
+              </div>
+              <div>
+                <label for="email" class="block text-sm font-medium text-slate-700 mb-1.5">E-mail</label>
+                <input type="email" id="email" name="email" required class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-primary-500 f[...]
+              </div>
+            </div>
+            <div>
+              <label for="subject" class="block text-sm font-medium text-slate-700 mb-1.5">Onderwerp</label>
+              <input type="text" id="subject" name="subject" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-primary-500 focus:bor[...]
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-medium text-slate-700 mb-1.5">Bericht</label>
+              <textarea id="message" name="message" rows="5" required class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-primary-500 [...]
+            </div>
+            <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-primary-800 text-white font-semibold px-8 py-3 rounded-xl hover:bg-primary-900 transitio[...]
+              Verstuur bericht
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-primary-950 text-slate-300 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-sm">© 2026 Brandon Resok Fader. Alle rechten voorbehouden.</p>
+        <p class="text-sm text-slate-400">Gemaakt met focus op kwaliteit en eenvoud.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile menu script -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    // Close mobile menu on link click
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+  </script>
+</body>
+</html>
